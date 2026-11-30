@@ -27,10 +27,10 @@ website:
   repo-url: https://github.com/mcanouil/quarto-revealjs-spotlight
   open-graph:
     image: assets/social/og-image.png
-    image-alt: "The quarto-revealjs-spotlight social card: the extension name and the \"extension\" badge over the line \"Highlight your mouse position with a spotlight effect\", beside a dark code window showing slides.qmd."
+    image-alt: "Social card for quarto-revealjs-spotlight: the name over the line 'Dim the slide around the pointer while the mouse button is held.', with the type revealjs-plugin under a thin line."
   twitter-card:
     image: assets/social/og-image.png
-    image-alt: "The quarto-revealjs-spotlight social card: the extension name and the \"extension\" badge over the line \"Highlight your mouse position with a spotlight effect\", beside a dark code window showing slides.qmd."
+    image-alt: "Social card for quarto-revealjs-spotlight: the name over the line 'Dim the slide around the pointer while the mouse button is held.', with the type revealjs-plugin under a thin line."
   # The Quarto project root is docs/, so without this the "Edit this page" links
   # point at the repository root and 404.
   repo-subdir: docs
