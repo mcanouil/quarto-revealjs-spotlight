@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.3.0 (2026-12-02)
+
 - feat!: Read the options from a top-level `revealjs-spotlight` key instead of `spotlight` under the `revealjs` format, and add `enabled` to turn the plugin off. Move existing options to the new key, because the old one is no longer read.
 
 ## 1.2.3 (2026-09-23)
