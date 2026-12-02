@@ -10,13 +10,12 @@ A spotlight is a thing that moves, so the deck is the only place any of this can
 ## A spotlight for a recording
 
 ```yaml
-format:
-  revealjs:
-    spotlight:
-      size: 90
-      presentingCursor: "default"
+format: revealjs
 revealjs-plugins:
   - spotlight
+revealjs-spotlight:
+  size: 90
+  presentingCursor: "default"
 ```
 
 A larger radius reads better once a slide is scaled down into a video frame, and keeping an ordinary cursor visible means the audience can follow the pointer even when the spotlight is off.
@@ -24,12 +23,11 @@ A larger radius reads better once a slide is scaled down into a video frame, and
 ## A coloured pointer for a bright room
 
 ```yaml
-format:
-  revealjs:
-    spotlight:
-      useAsPointer: true
-      pointerColor: "#b22222"
-      size: 30
+format: revealjs
+revealjs-spotlight:
+  useAsPointer: true
+  pointerColor: "#b22222"
+  size: 30
 ```
 
 Dimming works badly on a washed-out projector.
@@ -38,11 +36,10 @@ Dimming works badly on a washed-out projector.
 ## Triggered by a key rather than the mouse
 
 ```yaml
-format:
-  revealjs:
-    spotlight:
-      toggleSpotlightOnMouseDown: false
-      spotlightOnKeyPressAndHold: 73
+format: revealjs
+revealjs-spotlight:
+  toggleSpotlightOnMouseDown: false
+  spotlightOnKeyPressAndHold: 73
 ```
 
 Useful with a presenter remote that sends a key rather than a click.
@@ -52,10 +49,9 @@ The deck still has to be in presentation mode for the key to reach the plugin.
 ## Keeping the pointer on the slide
 
 ```yaml
-format:
-  revealjs:
-    spotlight:
-      lockPointerInsideCanvas: true
+format: revealjs
+revealjs-spotlight:
+  lockPointerInsideCanvas: true
 ```
 
 Holds the pointer inside the presentation on a multi-monitor setup, through the Pointer Lock API.
@@ -64,10 +60,9 @@ A browser may refuse it without a user gesture first.
 ## Turning off the fade
 
 ```yaml
-format:
-  revealjs:
-    spotlight:
-      fadeInAndOut: 0
+format: revealjs
+revealjs-spotlight:
+  fadeInAndOut: 0
 ```
 
 The spotlight then appears and disappears at once, which some find easier to follow than a fade.
@@ -75,11 +70,10 @@ The spotlight then appears and disappears at once, which some find easier to fol
 ## A crosshair while the spotlight is on
 
 ```yaml
-format:
-  revealjs:
-    spotlight:
-      spotlightCursor: "crosshair"
-      presentingCursor: "default"
+format: revealjs
+revealjs-spotlight:
+  spotlightCursor: "crosshair"
+  presentingCursor: "default"
 ```
 
 `spotlightCursor` applies only while the spotlight is on, and `presentingCursor` applies the rest of the time.
@@ -90,10 +84,9 @@ The value goes straight into the `cursor` style of the page, so any CSS cursor k
 ## A deck whose text stays selectable
 
 ```yaml
-format:
-  revealjs:
-    spotlight:
-      disablingUserSelect: false
+format: revealjs
+revealjs-spotlight:
+  disablingUserSelect: false
 ```
 
 The plugin turns text selection off when the deck enters [presentation mode](reference.html#presentation-mode), and turns it back on when the deck leaves.
@@ -107,8 +100,8 @@ Nothing else changes: presentation mode still sets the cursor from `presentingCu
 format:
   revealjs:
     include-after-body: presentation-mode.html
-    spotlight:
-      initialPresentationMode: false
+revealjs-spotlight:
+  initialPresentationMode: false
 ```
 
 `initialPresentationMode: false` starts the deck outside presentation mode.
@@ -137,9 +130,9 @@ The listener reads `event.code`, which a modifier key does not change.
 format:
   revealjs:
     include-after-body: latching-spotlight.html
-    spotlight:
-      toggleSpotlightOnMouseDown: false
-      presentingCursor: "default"
+revealjs-spotlight:
+  toggleSpotlightOnMouseDown: false
+  presentingCursor: "default"
 ```
 
 A held mouse button suits a quick gesture, not a long explanation.

@@ -7,21 +7,34 @@ description: "The complete spotlight configuration: the size, the cursors, how i
 ## Enabling the plugin
 
 ```yaml
-format:
-  revealjs:
-    spotlight:
-      size: 60
+format: revealjs
 revealjs-plugins:
   - spotlight
+revealjs-spotlight:
+  size: 60
 ```
 
-Options sit under a `spotlight` key inside the `revealjs` format.
+Options sit under a top-level `revealjs-spotlight` key, beside `revealjs-plugins`.
 The names are the plugin's own, so they are camel case rather than Quarto's usual hyphenated style.
+The old `spotlight` key under the `revealjs` format is no longer read.
+Move its options to `revealjs-spotlight`.
+
+## Turning the plugin off
+
+Set `enabled: false` to stop the plugin on one deck, or on a whole project when you set it in `_quarto.yml`.
+The plugin then adds nothing to the deck.
+A deck can override the project setting.
+
+```yaml
+revealjs-spotlight:
+  enabled: false
+```
 
 ## Options
 
 | Option | Default | Description |
 | --- | --- | --- |
+| `enabled` | `true` | Start the plugin. `false` leaves the deck as Quarto makes it. |
 | `size` | `60` | Radius of the spotlight, in pixels. `0` is read as unset and gives 60. |
 | `toggleSpotlightOnMouseDown` | `true` | Turn the spotlight on by holding the mouse button. |
 | `spotlightOnKeyPressAndHold` | `false` | A key code to hold instead. `false` disables it. |
@@ -34,7 +47,7 @@ The names are the plugin's own, so they are camel case rather than Quarto's usua
 | `useAsPointer` | `false` | Draw a coloured dot rather than dimming the slide. |
 | `pointerColor` | `red` | The colour of that dot. |
 
-: Options under `spotlight`. {.striped .hover tbl-colwidths="[30,12,58]"}
+: Options under `revealjs-spotlight`. {.striped .hover tbl-colwidths="[30,12,58]"}
 
 Every option is written into the deck configuration by the extension, and what you set is merged over it, so an option you leave out keeps the default in the table rather than falling back to the plugin's own.
 

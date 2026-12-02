@@ -4,9 +4,10 @@
 		"body": [
 			"revealjs-plugins:",
 			"  - spotlight",
-			"spotlight:",
-			"  size: ${1:60}",
-			"  toggleSpotlightOnMouseDown: ${2:true}"
+			"revealjs-spotlight:",
+			"  enabled: ${1:true}",
+			"  size: ${2:60}",
+			"  toggleSpotlightOnMouseDown: ${3:true}"
 		],
 		"description": "Configure the spotlight Reveal.js plugin"
 	}
