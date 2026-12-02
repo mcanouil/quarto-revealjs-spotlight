@@ -70,12 +70,11 @@ Hold the mouse button down and the slide dims around the pointer, so an audience
 ## Quick start
 
 ```yaml
-format:
-  revealjs:
-    spotlight:
-      size: 90
+format: revealjs
 revealjs-plugins:
   - spotlight
+revealjs-spotlight:
+  size: 90
 ```
 
 Then hold the mouse button down while presenting.

@@ -1,0 +1,16 @@
+---
+title: "Enabled fixture"
+format:
+  revealjs:
+    revealjs-plugins:
+      - spotlight
+---
+
+## First slide
+
+A slide with a paragraph.
+
+## Second slide
+
+- A first item.
+- A second item.

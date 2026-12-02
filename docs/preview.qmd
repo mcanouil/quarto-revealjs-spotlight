@@ -6,11 +6,11 @@ format:
   revealjs:
     theme: default
     slide-number: true
-    spotlight:
-      size: 90
-      presentingCursor: "default"
 revealjs-plugins:
   - spotlight
+revealjs-spotlight:
+  size: 90
+  presentingCursor: "default"
 ---
 
 ## Try it

@@ -5,9 +5,11 @@ quarto-required: ">=1.2.280"
 contributes:
   revealjs-plugins:
     - name: RevealSpotlight
-      script: spotlight.js
+      script:
+        - spotlight-options.js
+        - spotlight.js
       config:
-        spotlight:
+        revealjsSpotlight:
           # size of the spotlight
           size: 60
           # true: Locks the mouse pointer inside the presentation

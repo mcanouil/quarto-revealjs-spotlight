@@ -1,0 +1,12 @@
+project:
+  type: default
+  pre-render:
+    - cp -R ../_extensions _extensions
+  post-render:
+    - rm -rf _extensions
+  render:
+    - _enabled-fixture.qmd
+    - _disabled-fixture.qmd
+
+revealjs-spotlight:
+  enabled: true

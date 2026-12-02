@@ -6,12 +6,19 @@
 #   revealjs-plugins:
 #     - spotlight
 # With configuration under:
-#   spotlight:
+#   revealjs-spotlight:
+#     enabled: true
 #     size: 60
 
 $schema: https://m.canouil.dev/quarto-wizard/assets/schema/v2/extension-schema.json
 
+optionsKey: revealjs-spotlight
+
 options:
+  enabled:
+    type: boolean
+    default: true
+    description: "Enable or disable spotlight."
   size:
     type: integer
     default: 60
