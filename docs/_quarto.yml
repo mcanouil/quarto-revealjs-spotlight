@@ -134,3 +134,6 @@ extensions:
     # Blocks here are configuration to copy rather than files to save, so a
     # filename derived from the language would only add noise.
     auto-filename: false
+  clip:
+    # A clip with no text alternative is an error rather than a warning.
+    strict: true
