@@ -1,0 +1,16 @@
+---
+pagetitle: "Spotlight, large"
+format:
+  revealjs:
+    theme: default
+    output-file: spotlight-large.html
+    view-distance: 10
+    include-after-body: _demo.html
+    spotlight:
+      size: 130
+      presentingCursor: "default"
+revealjs-plugins:
+  - spotlight
+---
+
+{{< include _slides.qmd >}}

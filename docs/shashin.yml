@@ -1,0 +1,66 @@
+version: 1
+root: ..
+build: _samples
+output: assets/gallery
+base-path: "/quarto-revealjs-spotlight"
+inputs:
+  - _samples
+  - ../_extensions/spotlight
+  - _scripts/capture.sh
+  - _scripts/render-samples.sh
+  - _scripts/sync-extension.sh
+shots:
+  - name: hold-clip
+    source: _output/hold.html
+    kind: video
+    viewport: {width: 1280, height: 720}
+    aria-label: "A held mouse button dims a slide around the pointer, and the spotlight follows it down a list."
+    description: "A white slide titled Hold to point shows three bullets, with a small menu icon in the bottom left corner and a thin progress bar along the bottom edge. A script presses the mouse button down on the first bullet, and the slide dims to a dark grey veil with a bright circle around the pointer. The pointer moves down to the second and then the third bullet, and the circle follows it. The button is released and the slide turns white again. The Right arrow key moves to the slide titled Release to carry on, and the same hold and drag runs over its three bullets."
+    steps:
+      - wait: 800
+      - press: Alt+Digit1
+      - wait: 4200
+      - press: ArrowRight
+      - wait: 1000
+      - press: Alt+Digit1
+      - wait: 4200
+  - name: hold-poster
+    source: _output/hold.html
+    kind: revealjs
+    target: "#/hold"
+    viewport: {width: 1280, height: 720}
+    steps:
+      - press: Alt+Digit2
+      - wait: 600
+  - name: spotlight-small-revealjs-1
+    source: _output/spotlight-small.html
+    kind: revealjs
+    target: "#/release"
+    viewport: {width: 1280, height: 720}
+    steps:
+      - press: Alt+Digit2
+      - wait: 600
+  - name: spotlight-large-revealjs-1
+    source: _output/spotlight-large.html
+    kind: revealjs
+    target: "#/release"
+    viewport: {width: 1280, height: 720}
+    steps:
+      - press: Alt+Digit2
+      - wait: 600
+  - name: pointer-red-revealjs-1
+    source: _output/pointer-red.html
+    kind: revealjs
+    target: "#/release"
+    viewport: {width: 1280, height: 720}
+    steps:
+      - press: Alt+Digit3
+      - wait: 600
+  - name: pointer-blue-revealjs-1
+    source: _output/pointer-blue.html
+    kind: revealjs
+    target: "#/release"
+    viewport: {width: 1280, height: 720}
+    steps:
+      - press: Alt+Digit3
+      - wait: 600

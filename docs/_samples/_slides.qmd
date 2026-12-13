@@ -1,0 +1,11 @@
+## Hold to point {#hold}
+
+- Revenue grew in the second quarter.
+- Churn fell below two per cent.
+- Support tickets doubled after the launch.
+
+## Release to carry on {#release}
+
+- The deck looks as it did before.
+- The next slide waits for the arrow key.
+- Nothing was drawn on the slide in advance.

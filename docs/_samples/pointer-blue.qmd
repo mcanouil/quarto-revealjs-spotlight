@@ -1,0 +1,18 @@
+---
+pagetitle: "Pointer, blue"
+format:
+  revealjs:
+    theme: default
+    output-file: pointer-blue.html
+    view-distance: 10
+    include-after-body: _demo.html
+    spotlight:
+      useAsPointer: true
+      pointerColor: "#1f5fbf"
+      size: 30
+      presentingCursor: "default"
+revealjs-plugins:
+  - spotlight
+---
+
+{{< include _slides.qmd >}}

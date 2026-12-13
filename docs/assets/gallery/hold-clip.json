@@ -1,0 +1,5 @@
+{
+  "aria-label": "A held mouse button dims a slide around the pointer, and the spotlight follows it down a list.",
+  "description": "A white slide titled Hold to point shows three bullets, with a small menu icon in the bottom left corner and a thin progress bar along the bottom edge. A script presses the mouse button down on the first bullet, and the slide dims to a dark grey veil with a bright circle around the pointer. The pointer moves down to the second and then the third bullet, and the circle follows it. The button is released and the slide turns white again. The Right arrow key moves to the slide titled Release to carry on, and the same hold and drag runs over its three bullets.",
+  "duration": 10.88
+}

@@ -1,0 +1,16 @@
+---
+pagetitle: "Spotlight, small"
+format:
+  revealjs:
+    theme: default
+    output-file: spotlight-small.html
+    view-distance: 10
+    include-after-body: _demo.html
+    spotlight:
+      size: 40
+      presentingCursor: "default"
+revealjs-plugins:
+  - spotlight
+---
+
+{{< include _slides.qmd >}}
