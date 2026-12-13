@@ -22,7 +22,7 @@ revealjs-plugins:
 
 A larger radius reads better once a slide is scaled down into a video frame, and keeping an ordinary cursor visible means the audience can follow the pointer even when the spotlight is off.
 
-![The recording configuration. [Try it in the preview deck](preview.html#/try-it)](assets/gallery/hold-poster.png){group="examples" fig-alt="A slide with three bullets dimmed, and a bright circle of 90 pixels around the middle of the second bullet." width="1280" height="720" loading="lazy"}
+![The recording configuration. [Try it in the preview deck](preview.html#/try-it)](assets/gallery/hold-poster.png){group="examples" fig-alt="A slide titled Hold to point, dimmed to dark grey, with a bright circle of 90 pixels on the words 'below two' in the second of its three bullets." width="1280" height="720" loading="lazy"}
 
 ## A coloured pointer for a bright room
 
@@ -38,7 +38,7 @@ format:
 Dimming works badly on a washed-out projector.
 `useAsPointer` draws a coloured dot instead, which survives the room.
 
-![The pointer with its colour set. [Try it in the preview deck](preview.html#/as-a-coloured-pointer-instead)](assets/gallery/pointer-red-revealjs-1.png){group="examples" fig-alt="A slide with three bullets, not dimmed, and a red dot just after the end of the second bullet." width="1280" height="720" loading="lazy"}
+![The pointer with its colour set. [Try it in the preview deck](preview.html#/as-a-coloured-pointer-instead)](assets/gallery/pointer-red-revealjs-1.png){group="examples" fig-alt="A slide titled Release to carry on, not dimmed, with a red dot just after the end of the second of its three bullets." width="1280" height="720" loading="lazy"}
 
 ## Triggered by a key rather than the mouse
 

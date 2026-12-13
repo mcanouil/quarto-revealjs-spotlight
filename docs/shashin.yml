@@ -15,13 +15,9 @@ shots:
     kind: video
     viewport: {width: 1280, height: 720}
     aria-label: "A held mouse button dims a slide around the pointer, and the spotlight follows it down a list."
-    description: "A white slide titled Hold to point shows three bullets, with a small menu icon in the bottom left corner and a thin progress bar along the bottom edge. A script presses the mouse button down on the first bullet, and the slide dims to a dark grey veil with a bright circle around the pointer. The pointer moves down to the second and then the third bullet, and the circle follows it. The button is released and the slide turns white again. The Right arrow key moves to the slide titled Release to carry on, and the same hold and drag runs over its three bullets."
+    description: "A white slide titled Hold to point shows three bullets, with a small menu icon in the bottom left corner. A script presses the mouse button down on the first bullet, and the slide dims to a dark grey veil with a bright circle around the pointer. The pointer moves down to the second and then the third bullet, and the circle follows it. The button is released and the slide turns white again."
     steps:
       - wait: 800
-      - press: Alt+Digit1
-      - wait: 4200
-      - press: ArrowRight
-      - wait: 1000
       - press: Alt+Digit1
       - wait: 4200
   - name: hold-poster
@@ -50,14 +46,6 @@ shots:
       - wait: 600
   - name: pointer-red-revealjs-1
     source: _output/pointer-red.html
-    kind: revealjs
-    target: "#/release"
-    viewport: {width: 1280, height: 720}
-    steps:
-      - press: Alt+Digit3
-      - wait: 600
-  - name: pointer-blue-revealjs-1
-    source: _output/pointer-blue.html
     kind: revealjs
     target: "#/release"
     viewport: {width: 1280, height: 720}

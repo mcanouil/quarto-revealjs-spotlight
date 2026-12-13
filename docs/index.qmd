@@ -70,8 +70,7 @@ Hold the mouse button down and the slide dims around the pointer, so an audience
 
 ## See it in action
 
-The sample is a two-slide deck.
-The clip holds the mouse button down on a slide and drags the pointer down the bullets, then does the same on the next slide.
+The clip holds the mouse button down on a slide, drags the pointer down its three bullets, and lets go.
 A recording cannot hold a button, so the sample sends the plugin the same mouse events by script.
 
 {{< clip assets/gallery/hold-clip.mp4 poster=assets/gallery/hold-poster.png autoplay loop >}}
@@ -79,15 +78,13 @@ A recording cannot hold a button, so the sample sends the plugin the same mouse 
 The size and the colour come from the options.
 Each picture links to the slide of the [preview deck](preview.html) where you can hold the button yourself.
 
-::: {layout-ncol=2}
+::: {layout-ncol=3}
 
-![A 40 pixel spotlight. [Try it](preview.html#/try-it)](assets/gallery/spotlight-small-revealjs-1.png){group="revealjs" fig-alt="A slide with three bullets dimmed, and a small bright circle of 40 pixels around the middle of the second bullet." width="1280" height="720" loading="lazy"}
+![A 40 pixel spotlight. [Try it](preview.html#/try-it)](assets/gallery/spotlight-small-revealjs-1.png){group="revealjs" fig-alt="A slide titled Release to carry on, dimmed to dark grey, with a small bright circle of 40 pixels on the words 'waits for' in the second of its three bullets." width="1280" height="720" loading="lazy"}
 
-![A 130 pixel spotlight. [Try it](preview.html#/try-it)](assets/gallery/spotlight-large-revealjs-1.png){group="revealjs" fig-alt="The same slide dimmed, with a large bright circle of 130 pixels that lights the whole second bullet and the lines around it." width="1280" height="720" loading="lazy"}
+![A 130 pixel spotlight. [Try it](preview.html#/try-it)](assets/gallery/spotlight-large-revealjs-1.png){group="revealjs" fig-alt="The same slide dimmed, with a large bright circle of 130 pixels that lights the middle of all three bullets at once." width="1280" height="720" loading="lazy"}
 
-![A red pointer. [Try it](preview.html#/as-a-coloured-pointer-instead)](assets/gallery/pointer-red-revealjs-1.png){group="revealjs" fig-alt="The same slide, not dimmed, with a red dot just after the end of the second bullet." width="1280" height="720" loading="lazy"}
-
-![A blue pointer. [Try it](preview.html#/as-a-coloured-pointer-instead)](assets/gallery/pointer-blue-revealjs-1.png){group="revealjs" fig-alt="The same slide, not dimmed, with a blue dot just after the end of the second bullet." width="1280" height="720" loading="lazy"}
+![A red pointer, set by `pointerColor`. [Try it](preview.html#/as-a-coloured-pointer-instead)](assets/gallery/pointer-red-revealjs-1.png){group="revealjs" fig-alt="The same slide, not dimmed, with a red dot just after the end of the second bullet." width="1280" height="720" loading="lazy"}
 
 :::
 
@@ -108,7 +105,7 @@ Then hold the mouse button down while presenting.
 
 The [preview deck](preview.html) is built by this site.
 
-![](preview.html){.embed-art .nolightbox loading="lazy" title="A deck to try the spotlight on" style="--atelier-embed-art-ratio: 1.78;"}
+![](preview.html){.embed-art .nolightbox loading="lazy" title="A deck to try the spotlight on" fig-alt="The preview deck, open on its title slide, Spotlight in a deck, with the subtitle Hold the mouse button down." style="--atelier-embed-art-ratio: 1.78;"}
 
 See the [Reference](reference.qmd) for every option, and the [Examples](examples.qmd) for the configurations worth knowing.
 
