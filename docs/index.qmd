@@ -73,7 +73,7 @@ Hold the mouse button down and the slide dims around the pointer, so an audience
 The clip holds the mouse button down on a slide, drags the pointer down its three bullets, and lets go.
 A recording cannot hold a button, so the sample sends the plugin the same mouse events by script.
 
-{{< clip assets/gallery/hold-clip.mp4 poster=assets/gallery/hold-poster.png autoplay loop >}}
+{{< clip assets/gallery/hold-clip.mp4 autoplay loop poster=assets/gallery/hold-poster.png >}}
 
 The size and the colour come from the options.
 Each picture links to the slide of the [preview deck](preview.html) where you can hold the button yourself.
